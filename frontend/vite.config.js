@@ -17,3 +17,4 @@ export default defineConfig({
     }
   }
 })
+// Temporary Git status check
